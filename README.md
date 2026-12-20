@@ -2,7 +2,9 @@
 
 <h3 align="center">Text orders turned into routed, photographed jobs for a delivery crew.</h3>
 
-<p align="center"><img src="assets/badges/nextjs-16.svg" alt="Next.js 16" height="28"> <img src="assets/badges/react-19.svg" alt="React 19" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/postgres.svg" alt="Postgres" height="28"> <img src="assets/badges/better-auth.svg" alt="Better Auth" height="28"> <img src="assets/badges/maplibre.svg" alt="MapLibre" height="28"></p>
+Workflow automation and order management software for a delivery crew: Paddock20 turned text orders into routed, photographed jobs for Music City Weekend Co.
+
+<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="28"> <img src="assets/badges/react.svg" alt="React" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/postgres.svg" alt="Postgres" height="28"> <img src="assets/badges/better-auth.svg" alt="Better Auth" height="28"> <img src="assets/badges/maplibre.svg" alt="MapLibre" height="28"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
@@ -15,7 +17,7 @@
 
 <h3><img src="assets/head-features.png" alt="Feature rundown" width="100%"></h3>
 
-25 features, grouped by what they do for the owner.
+25 features, grouped by what they do.
 
 <p align="center"><img src="assets/features.png" alt="The features, grouped by group name" width="100%"></p>
 
@@ -75,15 +77,21 @@
 
 A page is a screen you can open, an API route is one job the app does behind it, and a database table is one kind of record it keeps.
 
-**Stack.** Next.js 16 · React 19 · TypeScript · Postgres with row-level security · Better Auth · MapLibre · installable web app with its own offline queue · scheduled jobs and an outside uptime check.
-
 <h3><img src="assets/head-screens.png" alt="Screens" width="100%"></h3>
 
-<p align="center"><img src="assets/screen-1.png" alt="Sign-in and the crew&#x27;s day. The orders app front door, then three crew screens: add orders from a text, check the bag at the store and hours." width="100%"></p>
+<p align="center"><img src="assets/screen-1.png" alt="After photos and the owner&#x27;s check. The crew photographs the setup, and the owner opens the order and chooses Looks good or Redo." width="100%"></p>
 
-<p align="center"><img src="assets/screen-2.png" alt="After photos and the owner&#x27;s check. The crew photographs the setup. The owner opens the order and chooses Looks good or Redo." width="100%"></p>
+<p align="center"><img src="assets/screen-2.png" alt="Sign-in and the crew&#x27;s day. The orders app front door, then three crew screens: add orders from a text, check the bag at the store and hours." width="100%"></p>
 
 <p align="center"><img src="assets/screen-3.png" alt="Paste, add and check. Paste the day&#x27;s text, add the store order and check the bag at the store." width="100%"></p>
+
+<h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
+
+**Built with:** `Next.js` · `React` · `TypeScript` · `Postgres` · `Better Auth` · `MapLibre` · `Offline queue` · `Email notifications` · `Progressive web app`
+
+<p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, Postgres, Better Auth, MapLibre, Offline queue, Email notifications, Progressive web app" width="100%"></p>
+
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
 
 ---
 
