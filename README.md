@@ -91,7 +91,7 @@ A page is a screen you can open, an API route is one job the app does behind it,
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, Postgres, Better Auth, MapLibre, Offline queue, Email notifications, Progressive web app" width="100%"></p>
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
